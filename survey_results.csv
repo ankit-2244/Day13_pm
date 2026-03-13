@@ -1,0 +1,56 @@
+respondent_id,age,department,salary,join_date,satisfaction_score,feedback,is_remote
+1,25,  HR ,"$55,000",2022-01-15,4.0,Great place!,Yes
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+3,,SALES,72000.5,2023-11-01,, ,TRUE
+4,-5,,not a number,xyz,2.0,N/A,False
+5,200,,48000,2020-02-20,10.0,ok,
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+7,  42  ,  Marketing  ,,2019-07-08,3.0,Excellent!!,1
+8,N/A,hR,"$90,000",,,,0
+9,29,IT,105000,2023-01-01,4.0,no comment,Yes
+10,31,Finance,80000,2022-12-12,1.0,Good,No
+1,25,  HR ,"$55,000",2022-01-15,4.0,Great place!,Yes
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+3,,SALES,72000.5,2023-11-01,, ,TRUE
+4,-5,,not a number,xyz,2.0,N/A,False
+5,200,,48000,2020-02-20,10.0,ok,
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+7,  42  ,  Marketing  ,,2019-07-08,3.0,Excellent!!,1
+8,N/A,hR,"$90,000",,,,0
+9,29,IT,105000,2023-01-01,4.0,no comment,Yes
+10,31,Finance,80000,2022-12-12,1.0,Good,No
+1,25,  HR ,"$55,000",2022-01-15,4.0,Great place!,Yes
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+3,,SALES,72000.5,2023-11-01,, ,TRUE
+4,-5,,not a number,xyz,2.0,N/A,False
+5,200,,48000,2020-02-20,10.0,ok,
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+7,  42  ,  Marketing  ,,2019-07-08,3.0,Excellent!!,1
+8,N/A,hR,"$90,000",,,,0
+9,29,IT,105000,2023-01-01,4.0,no comment,Yes
+10,31,Finance,80000,2022-12-12,1.0,Good,No
+1,25,  HR ,"$55,000",2022-01-15,4.0,Great place!,Yes
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+3,,SALES,72000.5,2023-11-01,, ,TRUE
+4,-5,,not a number,xyz,2.0,N/A,False
+5,200,,48000,2020-02-20,10.0,ok,
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+7,  42  ,  Marketing  ,,2019-07-08,3.0,Excellent!!,1
+8,N/A,hR,"$90,000",,,,0
+9,29,IT,105000,2023-01-01,4.0,no comment,Yes
+10,31,Finance,80000,2022-12-12,1.0,Good,No
+1,25,  HR ,"$55,000",2022-01-15,4.0,Great place!,Yes
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+3,,SALES,72000.5,2023-11-01,, ,TRUE
+4,-5,,not a number,xyz,2.0,N/A,False
+5,200,,48000,2020-02-20,10.0,ok,
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+7,  42  ,  Marketing  ,,2019-07-08,3.0,Excellent!!,1
+8,N/A,hR,"$90,000",,,,0
+9,29,IT,105000,2023-01-01,4.0,no comment,Yes
+10,31,Finance,80000,2022-12-12,1.0,Good,No
+1,25,  HR ,"$55,000",2022-01-15,4.0,Great place!,Yes
+2,34,engineering,65000,15/05/2021,5.0, Needs improvement ,no
+3,,SALES,72000.5,2023-11-01,, ,TRUE
+4,-5,,not a number,xyz,2.0,N/A,False
+5,200,,48000,2020-02-20,10.0,ok,

@@ -1,0 +1,10 @@
+respondent_id,age,department,salary,join_date,satisfaction_score,feedback,is_remote
+1,25.0,  HR ,76000.25,2022-01-15,4.0,Great place!,Yes
+2,34.0,engineering,65000.0,,5.0, Needs improvement ,no
+3,31.0,SALES,72000.5,2023-11-01,3.5,no feedback provided,TRUE
+4,31.0,unknown,76000.25,,2.0,no feedback provided,False
+5,31.0,unknown,76000.25,2020-02-20,3.5,ok,Yes
+7,42.0,  Marketing  ,76000.25,2019-07-08,3.0,Excellent!!,1
+8,31.0,hR,76000.25,,3.5,no feedback provided,0
+9,29.0,IT,105000.0,2023-01-01,4.0,no comment,Yes
+10,31.0,Finance,80000.0,2022-12-12,1.0,Good,No

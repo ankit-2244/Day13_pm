@@ -1,0 +1,20 @@
+{
+    "total_rows": 55,
+    "total_missing": 39,
+    "missing_per_column": {
+        "respondent_id": 0,
+        "age": 6,
+        "department": 6,
+        "salary": 5,
+        "join_date": 0,
+        "satisfaction_score": 11,
+        "feedback": 5,
+        "is_remote": 6
+    },
+    "duplicate_count": 46,
+    "wrong_types": {},
+    "invalid_values_count": {
+        "age": 12,
+        "satisfaction_score": 6
+    }
+}
